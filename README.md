@@ -8,9 +8,16 @@ The application operates under a secure-by-default architecture, offering two pr
 
 ---
 
-## 📸 User Interface Mockup
+## 📸 User Interface
 
-![Application GUI Mockup](gui_mockup_design.png)
+### Home Screen
+![Home Screen](Home.png)
+
+### Encryption Screen
+![Encryption Screen](Encrypt.png)
+
+### Decryption Screen
+![Decryption Screen](Decrypt.png)
 
 ---
 
