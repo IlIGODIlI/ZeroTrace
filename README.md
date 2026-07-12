@@ -11,13 +11,13 @@ The application operates under a secure-by-default architecture, offering two pr
 ## 📸 User Interface
 
 ### Home Screen
-![Home Screen](assets\Home.png)
+![Home Screen](assets/Home.png)
 
 ### Encryption Screen
-![Encryption Screen](assets\Encrypt.png)
+![Encryption Screen](assets/Encrypt.png)
 
 ### Decryption Screen
-![Decryption Screen](assets\Decrypt.png)
+![Decryption Screen](assets/Decrypt.png)
 
 ---
 
