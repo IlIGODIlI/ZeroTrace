@@ -7,7 +7,7 @@ name = "zerotrace"
 version = "2.0.0"
 description = "Encrypt files with AES-256-GCM, or shred them"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { file = "LICENSE" }
 dependencies = ["cryptography>=42"]
 
